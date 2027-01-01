@@ -26,7 +26,7 @@ SOFTWARE.
 
 # Credits
 
-Everything here is CC0 1.0.
+Everything here is CC0 1.0, only the font is not.
 
 - `sounds/`: cut, mixed and made equally loud by `sounds/make.py`, which names the file behind every one. From:
   - Kenney (kenney.nl): Impact Sounds, Sci-Fi Sounds, Interface Sounds, UI Audio, Digital Audio, Music Jingles, Voiceover Pack Fighter.
@@ -34,6 +34,7 @@ Everything here is CC0 1.0.
   - opengameart.org/content/: 68-workshop-sounds (hammering, wood, metal), 35-wooden-crackshitsdestructions, 75-cc0-breaking-falling-hit-sfx, chain-winch-sounds, chunky-explosion, gun-reload-sounds.
   - Music, same place: tower-defense-theme (`music-calm`, `music-ready`, `music-attacked`: parts of it), wacky-workings (`music-grab`), fast-fight-battle-music-looped (`music-attack`).
   - Our own, calculated: wind, things thrown, the duck, the fuse, the whistle of bombs, `splash`.
+- `fonts/rubik.ttf`: Rubik by The Rubik Project Authors (github.com/googlefonts/rubik), SIL Open Font License 1.1, text in `fonts/OFL.txt`; from github.com/google/fonts, only the Latin letters kept.
 - `heroes/` (from the castle game): made by `heroes/make.py` from the models and movements of Kay Lousberg (www.kaylousberg.com), KayKit Adventurers 1.0, CC0. Colors and some combinations of parts are ours.
 
 
