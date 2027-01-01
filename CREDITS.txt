@@ -26,10 +26,15 @@ SOFTWARE.
 
 # Credits
 
-Everything here is CC0 1.0 and taken from the castle game.
+Everything here is CC0 1.0.
 
-- `sounds/`: Kenney (kenney.nl); the packs are named in the castle game's `docs/CREDITS.md`. Only `fireBreath-1` and `-2` are by rubberduck (opengameart.org, 80 CC0 RPG SFX). `barrel-1` is mixed from Kenney's `boom-3` and `fallMachine-2`. `splash-1` and `-2` are our own, calculated.
-- `heroes/`: made by `heroes/make.py` from the models and movements of Kay Lousberg (www.kaylousberg.com), KayKit Adventurers 1.0, CC0. Colors and some combinations of parts are ours.
+- `sounds/`: cut, mixed and made equally loud by `sounds/make.py`, which names the file behind every one. From:
+  - Kenney (kenney.nl): Impact Sounds, Sci-Fi Sounds, Interface Sounds, UI Audio, Digital Audio, Music Jingles, Voiceover Pack Fighter.
+  - The Free Firearm Sound Library (opengameart.org/content/the-free-firearm-sound-library): the shots.
+  - opengameart.org/content/: 68-workshop-sounds (hammering, wood, metal), 35-wooden-crackshitsdestructions, 75-cc0-breaking-falling-hit-sfx, chain-winch-sounds, chunky-explosion, gun-reload-sounds.
+  - Music, same place: tower-defense-theme (`music-calm`, `music-ready`, `music-attacked`: parts of it), wacky-workings (`music-grab`), fast-fight-battle-music-looped (`music-attack`).
+  - Our own, calculated: wind, things thrown, the duck, the fuse, the whistle of bombs, `splash`.
+- `heroes/` (from the castle game): made by `heroes/make.py` from the models and movements of Kay Lousberg (www.kaylousberg.com), KayKit Adventurers 1.0, CC0. Colors and some combinations of parts are ours.
 
 
 Parts of Godot Engine by others:
