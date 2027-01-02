@@ -28,6 +28,7 @@ SOFTWARE.
 
 Everything here is CC0 1.0 or our own, only the font is not.
 
+- `sounds/` bell, bubble and pop: our own, calculated by `sounds/tones.py`.
 - `sounds/`: cut, mixed and made equally loud by `sounds/make.py`, which names the file behind every one. From:
   - Kenney (kenney.nl): Impact Sounds, Sci-Fi Sounds, Interface Sounds, UI Audio, Digital Audio, Music Jingles, Voiceover Pack Fighter.
   - The Free Firearm Sound Library (opengameart.org/content/the-free-firearm-sound-library): the shots.
