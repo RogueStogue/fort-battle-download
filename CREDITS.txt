@@ -31,9 +31,9 @@ Everything here is CC0 1.0 or our own, only the font is not.
 - `sounds/`: cut, mixed and made equally loud by `sounds/make.py`, which names the file behind every one. From:
   - Kenney (kenney.nl): Impact Sounds, Sci-Fi Sounds, Interface Sounds, UI Audio, Digital Audio, Music Jingles, Voiceover Pack Fighter.
   - The Free Firearm Sound Library (opengameart.org/content/the-free-firearm-sound-library): the shots.
-  - opengameart.org/content/: 68-workshop-sounds (hammering, wood, metal), 35-wooden-crackshitsdestructions, 75-cc0-breaking-falling-hit-sfx, chain-winch-sounds, chunky-explosion, gun-reload-sounds.
+  - opengameart.org/content/: 68-workshop-sounds (hammering, wood, metal), 35-wooden-crackshitsdestructions, 75-cc0-breaking-falling-hit-sfx, chain-winch-sounds, chunky-explosion, gun-reload-sounds, car-sound-effects-pack-low-quality (the engine of the cars, part of that of plane and tractor, the lid of the loot chest), crash-collision (planes and cars that crash).
   - Music, same place: tower-defense-theme (`music-calm`, `music-ready`, `music-attacked`: parts of it), wacky-workings (`music-grab`), fast-fight-battle-music-looped (`music-attack`).
-  - Our own, calculated: wind, things thrown, the duck, the fuse, the whistle of bombs, `splash`.
+  - Our own, calculated: wind, things thrown, the duck, the fuse, the whistle of bombs, `splash`, the propeller, the tractor's strokes, a plane that falls, the pop and the squeal of tires.
 - `fonts/rubik.ttf`: Rubik by The Rubik Project Authors (github.com/googlefonts/rubik), SIL Open Font License 1.1, text in `fonts/OFL.txt`; from github.com/google/fonts, only the Latin letters kept.
 - `heroes/`: the four bodies are our own, sculpted in numbers by `heroes/make.py` and `heroes/clay.py`. The movements (`moves.glb`) and the skeleton they belong to are by Kay Lousberg (www.kaylousberg.com), KayKit Adventurers 1.0, CC0, from the castle game.
 
